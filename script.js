@@ -6,7 +6,7 @@ const translations = {
     'title.home': 'Ricardo Villanueva Valdez — Digital Marketing & Content',
     'desc.home': 'Digital marketing portfolio of Ricardo Villanueva Valdez: strategy, social media, content production and brand design for brands in Chihuahua, México.',
     'title.work': 'Work — Ricardo Villanueva Valdez',
-    'desc.work': 'Selected work by Ricardo Villanueva Valdez: social media, campaigns and ads, brand and editorial design, photography and web.',
+    'desc.work': 'Selected work by Ricardo Villanueva Valdez: social media, campaigns and ads, motion graphics, brand and editorial design, photography and web.',
     'title.dhm': 'DHM Tools case — Ricardo Villanueva Valdez',
     'desc.dhm': 'Case study: end-to-end digital marketing for DHM Tools — strategy, social media, content production and the Shopify store.',
     'title.about': 'About — Ricardo Villanueva Valdez',
@@ -41,11 +41,12 @@ const translations = {
     'expertise.p5.title': 'E-commerce & Web',
     'expertise.p5.desc': 'Shopify channel management, e-commerce catalog UI, storefront and home page design.',
     'expertise.link': 'See related work',
-    'projects.sub': "Campaigns, social content, brand identity and photography for real clients. Filter by what you're looking for.",
+    'projects.sub': "Campaigns, social content, motion graphics, brand identity and photography for real clients. Filter by what you're looking for.",
     'filter.all': 'All',
     'topic.social': 'Social Media',
     'topic.campaign': 'Campaigns & Ads',
     'topic.brand': 'Brand & Editorial',
+    'topic.motion': 'Motion Graphics',
     'topic.content': 'Photo Content',
     'topic.web': 'Web & E-commerce',
     'case.eyebrow': 'Featured case · 2023–2025',
@@ -97,10 +98,17 @@ const translations = {
     'projects.dhmPgc.desc': 'Product YouTube Short for the REGO-FIX PGC 2506 clamping system.',
     'video.watchYoutube': 'Watch on YouTube',
     'ui.gallery': 'View gallery',
+    'ui.playVideo': 'Play video',
     'ui.close': 'Close',
     'ui.prev': 'Previous',
     'ui.next': 'Next',
     'ui.filter': 'Filter projects',
+    'projects.ingeniaLab.title': 'Ingenia Lab — Animated Call for Entries',
+    'projects.ingeniaLab.desc': 'Vertical piece for the Instituto de Innovación y Competitividad in Chihuahua, inviting secondary schools to win a STEM space: 3D shapes, a title that sparks into view, typed-on text and animated icons.',
+    'projects.ingeniaLab.meta': 'Motion graphics · Vertical video · 12 s',
+    'projects.degaPosadas.title': 'Degá — Holiday Party Reel',
+    'projects.degaPosadas.desc': 'Vertical reel for the restaurant-bar\'s posada menu: dish photos moving through transitions under animated type, a line-art frame and the logo.',
+    'projects.degaPosadas.meta': 'Motion graphics · Vertical video · 20 s',
     'projects.teckel.title': 'Teckel Estudio — Brand Identity',
     'projects.teckel.desc': 'Visual identity for a creative photo, video and design studio: logo, social banner, services flyer and poster.',
     'projects.teckel.meta': 'Brand identity · 5 pieces',
@@ -170,7 +178,7 @@ const translations = {
     'title.home': 'Ricardo Villanueva Valdez — Marketing Digital y Contenido',
     'desc.home': 'Portafolio de marketing digital de Ricardo Villanueva Valdez: estrategia, redes sociales, producción de contenido y diseño de marca para marcas en Chihuahua, México.',
     'title.work': 'Proyectos — Ricardo Villanueva Valdez',
-    'desc.work': 'Trabajo seleccionado de Ricardo Villanueva Valdez: redes sociales, campañas y anuncios, marca y diseño editorial, fotografía y web.',
+    'desc.work': 'Trabajo seleccionado de Ricardo Villanueva Valdez: redes sociales, campañas y anuncios, motion graphics, marca y diseño editorial, fotografía y web.',
     'title.dhm': 'Caso DHM Tools — Ricardo Villanueva Valdez',
     'desc.dhm': 'Caso de estudio: marketing digital de principio a fin para DHM Tools — estrategia, redes sociales, producción de contenido y la tienda Shopify.',
     'title.about': 'Sobre mí — Ricardo Villanueva Valdez',
@@ -205,11 +213,12 @@ const translations = {
     'expertise.p5.title': 'E-commerce y Web',
     'expertise.p5.desc': 'Gestión del canal Shopify, UI de catálogo de e-commerce, diseño de tienda y de página de inicio.',
     'expertise.link': 'Ver trabajos relacionados',
-    'projects.sub': 'Campañas, contenido para redes, identidad de marca y fotografía para clientes reales. Filtra por lo que buscas.',
+    'projects.sub': 'Campañas, contenido para redes, motion graphics, identidad de marca y fotografía para clientes reales. Filtra por lo que buscas.',
     'filter.all': 'Todo',
     'topic.social': 'Redes Sociales',
     'topic.campaign': 'Campañas y Anuncios',
     'topic.brand': 'Marca y Editorial',
+    'topic.motion': 'Motion Graphics',
     'topic.content': 'Contenido Fotográfico',
     'topic.web': 'Web y E-commerce',
     'case.eyebrow': 'Caso destacado · 2023–2025',
@@ -261,10 +270,17 @@ const translations = {
     'projects.dhmPgc.desc': 'YouTube Short de producto para el sistema de sujeción PGC 2506 de REGO-FIX.',
     'video.watchYoutube': 'Ver en YouTube',
     'ui.gallery': 'Ver galería',
+    'ui.playVideo': 'Ver video',
     'ui.close': 'Cerrar',
     'ui.prev': 'Anterior',
     'ui.next': 'Siguiente',
     'ui.filter': 'Filtrar proyectos',
+    'projects.ingeniaLab.title': 'Ingenia Lab — Convocatoria Animada',
+    'projects.ingeniaLab.desc': 'Pieza vertical para el Instituto de Innovación y Competitividad de Chihuahua que invita a secundarias a ganar un espacio STEM: formas 3D, título que aparece entre destellos, texto que se escribe e íconos animados.',
+    'projects.ingeniaLab.meta': 'Motion graphics · Video vertical · 12 s',
+    'projects.degaPosadas.title': 'Degá — Reel de Posadas',
+    'projects.degaPosadas.desc': 'Reel vertical para el menú de posadas del restaurante-bar: fotos de platillos con transiciones, tipografía, marco de líneas y logo animados.',
+    'projects.degaPosadas.meta': 'Motion graphics · Video vertical · 20 s',
     'projects.teckel.title': 'Teckel Estudio — Identidad de Marca',
     'projects.teckel.desc': 'Identidad visual para un estudio creativo de foto, video y diseño: logotipo, banner para redes, flyer de servicios y póster.',
     'projects.teckel.meta': 'Identidad de marca · 5 piezas',
@@ -437,7 +453,7 @@ if (filterBtns.length) {
   if (requested && [...filterBtns].some(btn => btn.dataset.filter === requested)) applyFilter(requested);
 }
 
-// Project galleries (lightbox)
+// Project galleries (lightbox). Items are images or .mp4 videos
 const galleries = {
   dhmDesign: [
     'assets/img/dhm-design-3-full.jpg',
@@ -448,6 +464,8 @@ const galleries = {
     'assets/img/dhm-design-6-full.jpg',
     'assets/img/dhm-design-7-full.jpg',
   ],
+  ingeniaLab: ['assets/video/ingenia-lab.mp4'],
+  degaPosadas: ['assets/video/dega-posadas.mp4'],
   lozanoWeb: ['assets/img/lozano-inicio-web-full.jpg'],
   lozanoAds: ['assets/img/lozano-anuncios-tonelaje-full.jpg'],
   lozanoCatalog: ['assets/img/lozano-revista-agosto-full.jpg'],
@@ -575,8 +593,30 @@ const lightboxCaption = document.getElementById('lightboxCaption');
 let currentGallery = [];
 let currentIndex = 0;
 
+const lightboxVideo = document.createElement('video');
+lightboxVideo.className = 'lightbox-img';
+lightboxVideo.controls = true;
+lightboxVideo.playsInline = true;
+lightboxVideo.hidden = true;
+if (lightbox) lightboxImg.after(lightboxVideo);
+
+function hideLightboxVideo() {
+  lightboxVideo.pause();
+  lightboxVideo.hidden = true;
+}
 function updateLightbox() {
-  lightboxImg.src = currentGallery[currentIndex];
+  const src = currentGallery[currentIndex];
+  const isVideo = src.endsWith('.mp4');
+  hideLightboxVideo();
+  lightboxImg.hidden = isVideo;
+  if (isVideo) {
+    lightboxVideo.src = src;
+    lightboxVideo.hidden = false;
+    // Rejected when the browser blocks autoplay; the controls are there to start it
+    lightboxVideo.play().catch(() => {});
+  } else {
+    lightboxImg.src = src;
+  }
   const multi = currentGallery.length > 1;
   lightboxCounter.textContent = multi ? `${currentIndex + 1} / ${currentGallery.length}` : '';
   lightboxPrev.hidden = !multi;
@@ -587,6 +627,7 @@ function openLightbox(slug, caption) {
   if (!list || !list.length) return;
   lightboxCaption.textContent = caption || '';
   lightboxImg.alt = caption || '';
+  lightboxVideo.setAttribute('aria-label', caption || '');
   currentGallery = list;
   currentIndex = 0;
   updateLightbox();
@@ -595,6 +636,7 @@ function openLightbox(slug, caption) {
   document.body.style.overflow = 'hidden';
 }
 function closeLightbox() {
+  hideLightboxVideo();
   lightbox.classList.remove('is-open');
   lightbox.setAttribute('aria-hidden', 'true');
   document.body.style.overflow = '';
@@ -639,6 +681,8 @@ if (lightbox) {
   document.addEventListener('keydown', e => {
     if (!lightbox.classList.contains('is-open')) return;
     if (e.key === 'Escape') closeLightbox();
+    // With a single item there is nowhere to go, and on the player the arrows seek
+    if (currentGallery.length < 2 || e.target === lightboxVideo) return;
     if (e.key === 'ArrowRight') showNext();
     if (e.key === 'ArrowLeft') showPrev();
   });
